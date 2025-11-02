@@ -1,0 +1,6 @@
+datasets==3.4.1
+evaluate==0.4.3
+numpy==2.2.6
+pandas==2.2.3
+seqeval==1.2.2
+transformers==4.51.3
